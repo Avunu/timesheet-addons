@@ -149,3 +149,7 @@ profile = "github:Avunu/odoo-standards-profile/release"
 
 [tool.odoo-nix.icons]
 src-icon = "assets/icons/timesheet-addons.png"
+
+[tool.odoo-nix.readme]
+title = "Avunu timesheet addons"
+tagline = "The running timesheet timer, on every Odoo screen"
