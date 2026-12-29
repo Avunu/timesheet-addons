@@ -13,13 +13,21 @@ OCA keeps the timer module it builds on from 19.0, as `hr_timesheet_time_control
 18.0 that module is `project_timesheet_time_control`, in
 [OCA/project](https://github.com/OCA/project).
 
-## Modules
+<!-- odoo-nix:begin addons -->
 
-| Module                                                                      | What it does                                                                                              | Licence           |
-| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ----------------- |
-| [`hr_timesheet_time_control_systray`](hr_timesheet_time_control_systray.md) | Shows the running timesheet timer, ticking, in the systray, with a stop button that works from any screen | AGPL-3.0-or-later |
+<!-- prettier-ignore-start -->
 
-Each module's README explains why it exists and how it works.
+## Addons
+
+### [Timesheet Time Control Systray](hr_timesheet_time_control_systray.md)
+
+`hr_timesheet_time_control_systray`
+
+Puts the running timesheet timer in the systray, counting up, on every screen.
+
+<!-- prettier-ignore-end -->
+
+<!-- odoo-nix:end addons -->
 
 ## Branches
 
